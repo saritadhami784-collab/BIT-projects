@@ -1,0 +1,1 @@
+//WAP to find the factorial of an input number.

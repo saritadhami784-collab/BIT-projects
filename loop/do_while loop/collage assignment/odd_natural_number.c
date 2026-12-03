@@ -1,0 +1,1 @@
+//WAP to find the sum of odd natural numbers from 1 to n.
